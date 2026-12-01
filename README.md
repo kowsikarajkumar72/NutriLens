@@ -1,5 +1,5 @@
 
-🍽️ NutriLens — Understand Every Bite.
+#🍽️ NutriLens — Understand Every Bite.
 
 AI-powered Food Recognition & Nutrition Analysis
 
